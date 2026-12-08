@@ -1,0 +1,44 @@
+# This file contains metadata for your plugin.
+
+# This file should be included when you package your plugin.
+# Mandatory items:
+
+[general]
+name=Geoproceso Red Hídrica
+qgisMinimumVersion=3.0
+description=Recorta la red hídrica con un límite administrativo, la separa por tipo de red y aplica buffers.
+version=0.1
+author=Daniel
+email=
+
+about=Plugin desarrollado para el Examen de la Unidad III de CTE 334 - Desarrollo de Aplicaciones SIG (UNAH). Solicita dos capas: la capa principal (Red Hídrica) y la capa de corte (límite de un departamento). Realiza un corte (clip) de la red hídrica, la separa en red primaria, secundaria y terciaria según el campo Codigo, y aplica un buffer de 100 m a la red primaria, 50 m a la secundaria y 20 m a la terciaria. Todas las capas generadas se guardan en memoria (TEMPORARY_OUTPUT).
+
+tracker=https://github.com/dan-sr/GeoprocesoRedHidrica/issues
+repository=https://github.com/dan-sr/GeoprocesoRedHidrica
+# End of mandatory metadata
+
+# Recommended items:
+
+hasProcessingProvider=no
+# Uncomment the following line and add your changelog:
+# changelog=
+
+# Tags are comma separated with spaces allowed
+tags=python, hydrology, buffer, clip, vector
+
+homepage=https://github.com/dan-sr/GeoprocesoRedHidrica
+category=Plugins
+icon=icon.png
+# experimental flag
+experimental=True
+
+# deprecated flag (applies to the whole plugin, not just a single version)
+deprecated=False
+
+# Since QGIS 3.8, a comma separated list of plugins to be installed
+# (or upgraded) can be specified.
+# Check the documentation for more information.
+# plugin_dependencies=
+
+# If the plugin can run on QGIS Server.
+server=False
